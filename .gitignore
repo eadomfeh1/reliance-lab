@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.DS_Store
+# Answers from people who used the "Team up" tab. Keep them off GitHub:
+# sharing data about people needs their consent (and ethics approval for research).
+results/sessions.csv
+results/fake*
